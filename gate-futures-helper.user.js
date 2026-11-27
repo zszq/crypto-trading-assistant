@@ -1532,7 +1532,7 @@ ${revealOnSelf ? `${hidden}${SHOW}` : `html.tm-hide-${key} ${box}${SHOW} ${inner
 			"box-shadow:0 2px 8px rgba(0,0,0,.25)",
 			"pointer-events:auto"
 		].join(";");
-		bar.textContent = `⚠ 所有仓位亏损已超过 100 USDT，机会很多，及时止损！`;
+		bar.textContent = `⚠ 所有仓位亏损已超过 100 USDT，及时止损，机会很多！`;
 		const emphasis = document.createElement("strong");
 		emphasis.textContent = "（只做确定性高的的行情！）";
 		emphasis.style.cssText = "color:#ffff00;font-weight:800";
